@@ -88,7 +88,7 @@ export default class WeekPicker extends Base<State, Props, Computed> {
                 prefixCls="${prefixCls}-picker-container"
                 popupTransitionName="{{transitionName}}"
                 dropdownClassName="{{dropdownClassName}}"
-                getCalendarContainer="{{getCalendarContainer}}"
+                getPopupContainer="{{getCalendarContainer}}"
                 visible="{{open}}"
                 action="{{disabled ? [] : trigger}}"
                 builtinPlacements="{{placements}}"
