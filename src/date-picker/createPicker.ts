@@ -53,7 +53,7 @@ export default function createPicker(calendar: any) {
                 prefixCls="${prefixCls}-picker-container"
                 popupTransitionName="{{transitionName}}"
                 dropdownClassName="{{dropdownClassName}}"
-                getCalendarContainer="{{getCalendarContainer}}"
+                getPopupContainer="{{getCalendarContainer}}"
                 visible="{{open}}"
                 action="{{disabled ? [] : trigger}}"
                 builtinPlacements="{{placements}}"
